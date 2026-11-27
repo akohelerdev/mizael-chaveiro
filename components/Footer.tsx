@@ -172,13 +172,23 @@ const Footer: React.FC = () => {
             </div>
 
             <div>
-              <p className="text-brand-orange font-bold text-[10px] uppercase tracking-wider mb-2">Bairros de Cajamar</p>
+              <p className="text-brand-orange font-bold text-[10px] uppercase tracking-wider mb-2">Cidades & Regiões</p>
               <ul className="space-y-2 text-gray-400">
-                <li><span className="text-gray-300 font-medium">Chaveiro Polvilho</span></li>
-                <li><span className="text-gray-300 font-medium">Chaveiro Jordanésia</span></li>
-                <li><span className="text-gray-300 font-medium">Chaveiro Portal dos Ipês</span></li>
-                <li><span className="text-gray-300 font-medium">Altos de Jordanésia / Vila Nova</span></li>
-                <li><span className="text-gray-300 font-medium">Santana de Parnaíba / Alphaville</span></li>
+                <li>
+                  <a href="/" className="text-white hover:text-brand-orange font-bold transition-colors flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-orange inline-block"></span>
+                    Chaveiro em Cajamar - SP (Home)
+                  </a>
+                </li>
+                <li>
+                  <a href="/santana-de-parnaiba" className="text-white hover:text-brand-orange font-bold transition-colors flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-orange inline-block"></span>
+                    Chaveiro em Santana de Parnaíba - SP
+                  </a>
+                </li>
+                <li><span className="text-gray-300 font-medium">Chaveiro Polvilho & Jordanésia</span></li>
+                <li><span className="text-gray-300 font-medium">Chaveiro Portal dos Ipês & Alphaville</span></li>
+                <li><span className="text-gray-300 font-medium">Altos de Jordanésia & Fazendinha</span></li>
               </ul>
             </div>
           </div>

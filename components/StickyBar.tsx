@@ -82,21 +82,23 @@ const StickyBar: React.FC = () => {
         {/* Action CTAs */}
         <div className="flex items-center gap-2 sm:gap-3">
           <a 
+            href={whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 bg-gradient-to-r from-[#22c55e] to-[#16a34a] hover:from-[#25d366] hover:to-[#1ebb5b] text-white px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-2xl font-black text-xs shadow-[0_0_20px_rgba(34,197,94,0.4)] ring-2 ring-emerald-400/40 uppercase tracking-widest hover:scale-105 active:scale-95 transition-all"
+            aria-label="Chamar no WhatsApp"
+          >
+            <WhatsAppIcon className="w-4 h-4 sm:w-5 sm:h-5 fill-current" />
+            <span>WHATSAPP</span>
+          </a>
+
+          <a 
             href={`tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`} 
-            className="flex items-center gap-2 bg-[#dc2626]/20 hover:bg-[#dc2626]/35 text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs border border-[#dc2626]/60 hover:border-[#dc2626] shadow-[0_0_15px_rgba(220,38,38,0.25)] uppercase tracking-widest transition-all active:scale-95"
+            className="flex items-center gap-2 bg-[#dc2626]/20 hover:bg-[#dc2626]/35 text-white px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-2xl font-black text-xs border border-[#dc2626]/60 hover:border-[#dc2626] shadow-[0_0_15px_rgba(220,38,38,0.25)] uppercase tracking-widest transition-all active:scale-95"
             aria-label="Ligar para o chaveiro"
           >
             <Phone className="w-4 h-4 text-[#facc15] fill-[#facc15]/30" />
             <span className="hidden sm:inline">LIGAR</span>
-          </a>
-
-          <a 
-            href={whatsappLink} 
-            className="flex items-center gap-2 bg-gradient-to-r from-[#22c55e] to-[#16a34a] hover:from-[#25d366] hover:to-[#1ebb5b] text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs shadow-[0_0_20px_rgba(34,197,94,0.35)] ring-1 ring-amber-400/30 uppercase tracking-widest hover:scale-105 active:scale-95 transition-all"
-            aria-label="Chamar chaveiro no WhatsApp"
-          >
-            <WhatsAppIcon className="w-4 h-4 sm:w-5 sm:h-5 fill-current" />
-            <span>WHATS</span>
           </a>
         </div>
       </div>
