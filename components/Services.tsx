@@ -23,6 +23,17 @@ const Services: React.FC<ServicesProps> = ({ city }) => {
   return (
     <section id="services" className="py-12 bg-transparent scroll-mt-28 relative">
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
+        <div className="text-center mb-10">
+          <span className="text-brand-orange text-xs sm:text-sm font-black uppercase tracking-[0.25em] block mb-2">
+            Atendimento Rápido e Seguro em Cajamar
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white uppercase tracking-tight">
+            Nossos Serviços de Chaveiro 24 Horas
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base font-medium mt-3">
+            Atendemos residências, comércios e veículos em Polvilho, Jordanésia, Portal dos Ipês, Altos de Jordanésia e toda a região.
+          </p>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
           {SERVICES.map((service, index) => {
              const serviceMsg = service.whatsappMessage;

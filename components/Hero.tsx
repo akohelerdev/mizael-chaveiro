@@ -57,7 +57,7 @@ export const Hero: React.FC<HeroProps> = ({ cidadeNome = "CAJAMAR" }) => {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl lg:mx-0 mx-auto font-medium leading-relaxed">
-              Atendimento emergencial rápido em 15 a 25 minutos em {cidadeNome} e região. Abertura técnica de portas, veículos, troca de fechaduras e cópia de chaves com precisão técnica. Plantão dia, noite e feriados.
+              Atendimento emergencial rápido em {cidadeNome.toUpperCase()} e região. Abertura técnica de portas, veículos, troca de fechaduras e cópia de chaves com precisão técnica. Plantão dia, noite e feriados.
             </p>
 
             {/* CTA Buttons */}

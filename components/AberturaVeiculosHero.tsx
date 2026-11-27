@@ -43,7 +43,7 @@ export const AberturaVeiculosHero: React.FC = () => {
               </span>
             </h1>
             <p className="text-gray-200 text-sm sm:text-base md:text-lg max-w-xl font-medium leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
-              Trancou a chave dentro do carro ou no porta-malas? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Chegamos rápido até você em 15 a 25 minutos.
+              Trancou a chave dentro do carro ou no porta-malas? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Atendimento emergencial rápido em Cajamar e região.
             </p>
 
           </m.div>

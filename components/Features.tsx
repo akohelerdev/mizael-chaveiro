@@ -28,8 +28,15 @@ const Features: React.FC = () => {
     <section id="features" className="py-24 bg-transparent relative">
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight mb-4">Por que escolher a Mizael Chaveiro?</h2>
-          <p className="text-gray-400 max-w-xl mx-auto font-medium">Equipamentos de alta tecnologia e o compromisso de quem é especialista no assunto.</p>
+          <span className="text-brand-orange text-xs sm:text-sm font-black uppercase tracking-[0.25em] block mb-2">
+            Chaveiro de Confiança em Cajamar
+          </span>
+          <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight mb-4">
+            Por que escolher a Mizael Chaveiro?
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto font-medium">
+            Atendimento residencial, comercial e automotivo com equipamentos de alta tecnologia e plantão 24h em toda a região de Cajamar.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

@@ -172,11 +172,13 @@ const Footer: React.FC = () => {
             </div>
 
             <div>
-              <p className="text-brand-orange font-bold text-[10px] uppercase tracking-wider mb-2">Atendimento Regional</p>
+              <p className="text-brand-orange font-bold text-[10px] uppercase tracking-wider mb-2">Bairros de Cajamar</p>
               <ul className="space-y-2 text-gray-400">
-                <li><span className="text-gray-300 font-medium">Cajamar - SP</span></li>
-                <li><span className="text-gray-300 font-medium">Santana de Parnaíba - SP</span></li>
-                <li><span className="text-gray-300 font-medium">Atendimento Rápido no Local</span></li>
+                <li><span className="text-gray-300 font-medium">Chaveiro Polvilho</span></li>
+                <li><span className="text-gray-300 font-medium">Chaveiro Jordanésia</span></li>
+                <li><span className="text-gray-300 font-medium">Chaveiro Portal dos Ipês</span></li>
+                <li><span className="text-gray-300 font-medium">Altos de Jordanésia / Vila Nova</span></li>
+                <li><span className="text-gray-300 font-medium">Santana de Parnaíba / Alphaville</span></li>
               </ul>
             </div>
           </div>

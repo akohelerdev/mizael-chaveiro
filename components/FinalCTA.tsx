@@ -19,11 +19,14 @@ const FinalCTA: React.FC = () => {
           {/* Top subtle neon line */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-48 h-[2px] bg-gradient-to-r from-transparent via-brand-orange to-transparent" />
           
+          <span className="text-brand-orange text-xs sm:text-sm font-black uppercase tracking-[0.25em] block mb-2">
+            Chaveiro 24 Horas em Cajamar
+          </span>
           <h2 className="text-4xl md:text-5xl font-black text-white uppercase tracking-tight mb-4 text-shadow-neon">
             Solução Imediata
           </h2>
           <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-xl mx-auto font-medium leading-relaxed">
-            Nossos especialistas estão de plantão. Atendimento emergencial rápido, seguro e com alta tecnologia em Cajamar e região.
+            Nossos especialistas estão de plantão. Atendimento emergencial rápido em CAJAMAR e região. Abertura técnica de portas, veículos, troca de fechaduras e cópia de chaves com precisão técnica. Plantão dia, noite e feriados.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

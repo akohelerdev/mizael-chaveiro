@@ -223,20 +223,24 @@ export const STATS: Stat[] = [
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Quebrei a chave, consigo atendimento agora?",
-    answer: "Sim — nossos equipamentos são de última geração, proporcionando rapidez e qualidade no serviço imediato."
+    question: "Preciso de um chaveiro agora em Cajamar, vocês atendem rápido?",
+    answer: "Sim! A Mizael Chaveiro atua com atendimento emergencial rápido em Cajamar e região. Nossa unidade móvel de plantão 24h atende prontamente em Polvilho, Jordanésia, Portal dos Ipês e proximidades."
   },
   {
-    question: "Vai danificar a porta?",
-    answer: "Utilizamos ferramentas de precisão para realizar uma abertura limpa, sem riscos ou danos à estrutura."
+    question: "A abertura de portas residenciais ou de carros danifica a fechadura?",
+    answer: "Não. Realizamos abertura técnica sem danos com ferramentas de alta precisão (gazúas especiais, decodificadores e cunhas pneumáticas), preservando o miolo, a porta e a pintura."
   },
   {
-    question: "Vocês atendem perto de mim?",
-    answer: "Atendimento ágil — estamos estrategicamente localizados para chegar rápido em Cajamar, Santana de Parnaíba e região."
+    question: "Vocês atendem perto de mim em quais bairros de Cajamar?",
+    answer: "Atendemos todos os bairros de Cajamar (Polvilho, Jordanésia, Altos de Jordanésia, Portal dos Ipês, Vila Nova, Guaturinho) e também Santana de Parnaíba (Alphaville, Tamboré, Fazendinha)."
   },
   {
-    question: "Abertura de carros também?",
-    answer: "Sim, veículos nacionais e importados com equipamentos especializados e abertura técnica."
+    question: "Fazem cópia de chave codificada, chave canivete e chave presencial no local?",
+    answer: "Sim! Possuímos maquinário computadorizado móvel para corte de lâmina e programação eletrônica de chaves codificadas, canivetes e Smart Keys diretamente onde seu veículo estiver."
+  },
+  {
+    question: "Qual o horário de atendimento do chaveiro?",
+    answer: "Atendemos 24 horas por dia, 7 dias por semana — dia, noite, madrugadas, domingos e feriados para qualquer socorro emergencial."
   }
 ];
 

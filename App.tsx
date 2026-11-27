@@ -129,11 +129,11 @@ const App: React.FC = () => {
     const name = COMPANY_INFO.name;
 
     let title = `${name} | Chaveiro 24 Horas em ${city} - Atendimento Rápido`;
-    let desc = `Chaveiro 24 Horas em ${city}. Atendimento emergencial rápido em 15 a 25 minutos. Abertura técnica de portas, veículos, troca de fechaduras e cópia de chaves com precisão técnica. Plantão dia, noite e feriados.`;
+    let desc = `Chaveiro 24 Horas em ${city}. Atendimento emergencial rápido em CAJAMAR e região. Abertura técnica de portas, veículos, troca de fechaduras e cópia de chaves com precisão técnica. Plantão dia, noite e feriados.`;
 
     if (isAbertura) {
       title = `Abertura de Carros 24h ${city} | ${name}`;
-      desc = `Trancou a chave dentro do carro ou no porta-malas em ${city}? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Chegamos rápido até você em 15 a 25 minutos.`;
+      desc = `Trancou a chave dentro do carro ou no porta-malas em ${city}? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Atendimento emergencial rápido em Cajamar e região.`;
     } else if (isChaves) {
       title = `Cópia e Codificação de Chaves Automotivas em ${city} | ${name}`;
       desc = `Perdeu a única chave do carro ou precisa de uma reserva em ${city}? Fazemos a programação de chave codificada com equipamentos especializados e total segurança e com garantia.`;
