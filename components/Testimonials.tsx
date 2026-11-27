@@ -20,39 +20,17 @@ interface TestimonialsProps {
 }
 
 const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTIMONIALS, className = "py-20 md:py-24" }) => {
-  const [visibleCount, setVisibleCount] = useState(4);
   const scrollRef = useRef<HTMLDivElement>(null);
-  const sentinelRef = useRef<HTMLDivElement>(null);
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
 
-  const visibleData = data.slice(0, visibleCount);
-  const hasMore = data.length > visibleCount;
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && visibleCount < data.length) {
-          setVisibleCount(data.length);
-        }
-      },
-      { rootMargin: '0px 200px 0px 0px', threshold: 0.1 }
-    );
-
-    const current = sentinelRef.current;
-    if (current) observer.observe(current);
-
-    return () => {
-      if (current) observer.unobserve(current);
-    };
-  }, [visibleCount, data.length]);
-
   const scroll = (direction: 'left' | 'right') => {
     if (scrollRef.current) {
-      const { current } = scrollRef;
-      const scrollAmount = current.clientWidth * 0.75;
-      current.scrollBy({
+      const container = scrollRef.current;
+      const cardWidth = container.querySelector('.snap-start')?.clientWidth || 340;
+      const scrollAmount = cardWidth + 24; // card width + gap
+      container.scrollBy({
         left: direction === 'left' ? -scrollAmount : scrollAmount,
         behavior: 'smooth'
       });
@@ -136,12 +114,12 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
           onMouseMove={handleMouseMove}
           onMouseUp={handleMouseUpOrLeave}
           onMouseLeave={handleMouseUpOrLeave}
-          className={`flex gap-6 overflow-x-auto hide-scrollbar pb-6 px-1 rounded-3xl snap-x ${
-            isMouseDown ? 'cursor-grabbing scroll-auto' : 'cursor-grab scroll-smooth'
+          className={`flex gap-6 overflow-x-auto hide-scrollbar pb-6 px-1 rounded-3xl snap-x scroll-smooth select-none ${
+            isMouseDown ? 'cursor-grabbing' : 'cursor-grab'
           }`}
-          style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-y' }}
+          style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-x pan-y', scrollSnapType: 'x mandatory' }}
         >
-          {visibleData.map((t, i) => {
+          {data.map((t, i) => {
             const initials = t.name.split(' ').filter(Boolean).slice(0, 2).map(n => n[0]).join('').toUpperCase();
             const bgColors = ['bg-orange-500', 'bg-blue-500', 'bg-green-500', 'bg-purple-500'];
             
@@ -235,23 +213,6 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
               </m.div>
             );
           })}
-
-          {hasMore && (
-            <div
-              ref={sentinelRef}
-              className="flex-shrink-0 w-[260px] sm:w-[300px] bg-slate-950/40 p-6 sm:p-8 rounded-[2rem] sm:rounded-[2.5rem] border border-dashed border-white/10 flex flex-col items-center justify-center snap-start text-center"
-            >
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange mb-3 sm:mb-4 animate-pulse">
-                <Star className="w-7 h-7 sm:w-8 sm:h-8 fill-brand-orange" />
-              </div>
-              <h4 className="font-black text-white text-base sm:text-lg mb-2 uppercase italic tracking-tight">
-                Carregando mais avaliações...
-              </h4>
-              <p className="text-gray-400 text-xs px-2 sm:px-4">
-                Role para ver mais avaliações reais de clientes no Google
-              </p>
-            </div>
-          )}
         </div>
       </div>
     </section>
