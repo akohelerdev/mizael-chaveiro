@@ -192,7 +192,19 @@ const Footer: React.FC = () => {
               {COMPANY_INFO.address && (
                 <li className="flex items-start gap-3 text-gray-300">
                   <MapPin className="w-5 h-5 text-brand-orange flex-shrink-0 mt-1" />
-                  <span className="text-sm leading-relaxed">{COMPANY_INFO.address}</span>
+                  {COMPANY_INFO.addressLink ? (
+                    <a 
+                      href={COMPANY_INFO.addressLink} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-sm leading-relaxed hover:text-brand-orange transition-colors underline underline-offset-4 decoration-brand-orange/40"
+                      title="Abrir no Google Maps"
+                    >
+                      {COMPANY_INFO.address} (Ver no Google Maps)
+                    </a>
+                  ) : (
+                    <span className="text-sm leading-relaxed">{COMPANY_INFO.address}</span>
+                  )}
                 </li>
               )}
               <li className="flex items-center gap-3 text-gray-300">

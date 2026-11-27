@@ -6,11 +6,11 @@ export const COMPANY_INFO = {
   name: "Mizael Chaveiro",
   whatsapp: "5511976046701",
   phone: "11 97604-6701",
-  address: "",
+  address: "Cajamar - SP",
   neighborhood: "Cajamar e Santana de Parnaíba",
   city: "Cajamar - SP",
   region: "Cajamar e Santana de Parnaíba - SP",
-  addressLink: "",
+  addressLink: "https://share.google/b0U9BkVpn8NO36nYh",
   whatsappMessage: "Olá, vim do site e preciso de um serviço de chaveiro.",
   logo: "/logo.webp"
 };
