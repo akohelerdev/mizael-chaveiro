@@ -135,9 +135,9 @@ const Footer: React.FC = () => {
         <div className="border-t border-white/10 pt-10 pb-8 my-8">
           <div className="flex items-center gap-2 mb-6">
             <div className="w-1.5 h-4 bg-brand-orange"></div>
-            <h3 className="text-white font-black uppercase tracking-wider text-xs sm:text-sm">
+            <p className="text-white font-black uppercase tracking-wider text-xs sm:text-sm">
               Especialidades Técnicas & Páginas Rápidas
-            </h3>
+            </p>
           </div>
           
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-6 gap-y-3 text-xs">
@@ -185,9 +185,9 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12 border-t border-white/5 pt-12">
           {/* Contact */}
           <div className="col-span-1">
-            <h3 className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
-              <div className="w-1 h-4 bg-brand-orange"></div> Contato
-            </h3>
+            <p className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
+              <span className="w-1 h-4 bg-brand-orange inline-block"></span> Contato
+            </p>
             <ul className="space-y-4">
               {COMPANY_INFO.address && (
                 <li className="flex items-start gap-3 text-gray-300">
@@ -206,9 +206,9 @@ const Footer: React.FC = () => {
 
           {/* Links */}
           <div className="col-span-1">
-             <h3 className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
-               <div className="w-1 h-4 bg-brand-orange"></div> Navegação
-             </h3>
+             <p className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
+               <span className="w-1 h-4 bg-brand-orange inline-block"></span> Navegação
+             </p>
              <ul className="grid grid-cols-2 gap-y-3 text-sm">
                <li>
                  <a href="#home" onClick={(e) => scrollToSection(e, 'home')} className="hover:text-brand-orange transition-colors">Início</a>
@@ -232,9 +232,9 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="col-span-1">
-            <h3 className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
-              <div className="w-1 h-4 bg-brand-orange"></div> Atendimento
-            </h3>
+            <p className="text-white font-bold mb-6 uppercase tracking-wider text-sm flex items-center gap-2">
+              <span className="w-1 h-4 bg-brand-orange inline-block"></span> Atendimento
+            </p>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
               Equipe técnica disponível para atendimentos emergenciais em Cajamar, Santana de Parnaíba e região.
             </p>

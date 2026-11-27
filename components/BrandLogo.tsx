@@ -62,7 +62,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'navbar', classN
   return (
     <div className={`flex items-center gap-2.5 sm:gap-3.5 select-none ${className}`}>
       <div className="relative flex-shrink-0 group">
-        <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-red-600/40 via-amber-400/30 to-red-700/40 blur-sm opacity-70 group-hover:opacity-100 transition-opacity" />
+        <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-[#dc2626] via-[#facc15] to-[#1e3a8a] blur-sm opacity-75 group-hover:opacity-100 transition-opacity" />
         <picture>
           <source srcSet="/logo.webp" type="image/webp" />
           <img 
@@ -71,7 +71,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'navbar', classN
             width="56"
             height="56"
             onError={() => setImgError(true)}
-            className="relative h-11 sm:h-13 w-11 sm:w-13 object-contain filter drop-shadow-[0_4px_16px_rgba(180,25,45,0.5)] group-hover:scale-105 transition-transform duration-200 rounded-full border border-amber-400/30"
+            className="relative h-11 sm:h-13 w-11 sm:w-13 object-contain filter drop-shadow-[0_4px_16px_rgba(250,204,21,0.4)] group-hover:scale-105 transition-transform duration-200 rounded-full border border-amber-400/50 bg-[#0d1630]"
             decoding="async"
           />
         </picture>
@@ -79,11 +79,11 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'navbar', classN
 
       <div className="flex flex-col text-left leading-none">
         <div className="flex items-center gap-1.5">
-          <span className="font-bebas text-xl sm:text-2xl tracking-wider text-[#FAF2E6] drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
-            {COMPANY_INFO.name.toUpperCase()}
+          <span className="font-bebas text-xl sm:text-2xl tracking-wider text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+            <span className="text-[#ef4444]">MIZAEL</span> <span className="text-[#facc15]">CHAVEIRO</span>
           </span>
         </div>
-        <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.22em] text-amber-400/90 drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)] mt-0.5">
+        <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.22em] text-gray-200 drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)] mt-0.5">
           SERVIÇOS RÁPIDOS 24H
         </span>
       </div>

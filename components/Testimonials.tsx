@@ -164,9 +164,9 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
 
                   {/* Nome e Info */}
                   <div className="min-w-0 flex-1">
-                    <h4 className="font-bold text-[#111827] text-base sm:text-lg leading-tight truncate">
+                    <p className="font-bold text-[#111827] text-base sm:text-lg leading-tight truncate">
                       {t.name}
-                    </h4>
+                    </p>
                     <span className="text-[11px] text-gray-500 font-medium">
                       • {Math.floor(Math.random() * 15) + 1} avaliações
                     </span>

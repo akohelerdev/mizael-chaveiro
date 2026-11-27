@@ -33,17 +33,17 @@ const StickyBar: React.FC = () => {
     <nav 
       className={`fixed top-0 left-0 w-full z-[60] transition-all duration-300 ease-out border-b ${
         isScrolled
-          ? 'bg-gradient-to-r from-[#1c0205]/75 via-[#38060d]/70 to-[#1c0205]/75 backdrop-blur-xl border-amber-500/25 shadow-[0_12px_36px_rgba(0,0,0,0.65),0_0_25px_rgba(180,25,45,0.25)] h-[76px] sm:h-[84px]'
-          : 'bg-gradient-to-r from-[#240307]/95 via-[#4a0912]/95 to-[#240307]/95 backdrop-blur-md border-amber-500/35 shadow-[0_6px_25px_rgba(0,0,0,0.5)] h-[84px] sm:h-[94px]'
+          ? 'bg-gradient-to-r from-[#070b19]/90 via-[#0d1630]/90 to-[#070b19]/90 backdrop-blur-xl border-amber-400/30 shadow-[0_12px_36px_rgba(0,0,0,0.7),0_0_20px_rgba(250,204,21,0.15)] h-[76px] sm:h-[84px]'
+          : 'bg-gradient-to-r from-[#0a1126]/95 via-[#101b3d]/95 to-[#0a1126]/95 backdrop-blur-md border-amber-400/40 shadow-[0_6px_25px_rgba(0,0,0,0.6)] h-[84px] sm:h-[94px]'
       }`}
     >
-      {/* Metallic edge highlight line top and bottom */}
-      <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-red-400/40 to-transparent pointer-events-none" />
-      <div className="absolute bottom-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-amber-400/50 to-transparent pointer-events-none" />
+      {/* Edge highlight lines */}
+      <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626] to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#facc15] to-transparent pointer-events-none" />
 
-      {/* Subtle ambient metallic glow reflections */}
-      <div className="absolute -top-10 left-12 w-48 h-24 bg-red-600/20 rounded-full blur-2xl pointer-events-none" />
-      <div className="absolute -top-10 right-20 w-48 h-24 bg-amber-500/10 rounded-full blur-2xl pointer-events-none" />
+      {/* Subtle ambient glow reflections with Navy, Red and Gold */}
+      <div className="absolute -top-10 left-12 w-48 h-24 bg-[#dc2626]/25 rounded-full blur-2xl pointer-events-none" />
+      <div className="absolute -top-10 right-20 w-48 h-24 bg-[#facc15]/20 rounded-full blur-2xl pointer-events-none" />
 
       <div className="container mx-auto max-w-7xl px-4 flex justify-between items-center h-full relative z-10">
         
@@ -83,10 +83,10 @@ const StickyBar: React.FC = () => {
         <div className="flex items-center gap-2 sm:gap-3">
           <a 
             href={`tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`} 
-            className="flex items-center gap-2 bg-gradient-to-b from-[#5c0c16]/75 to-[#3b060d]/75 hover:from-[#6f101c]/90 hover:to-[#4a0811]/90 text-amber-200 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs border border-amber-400/40 hover:border-amber-400/80 shadow-[0_0_15px_rgba(217,119,6,0.15)] uppercase tracking-widest transition-all active:scale-95"
+            className="flex items-center gap-2 bg-[#dc2626]/20 hover:bg-[#dc2626]/35 text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs border border-[#dc2626]/60 hover:border-[#dc2626] shadow-[0_0_15px_rgba(220,38,38,0.25)] uppercase tracking-widest transition-all active:scale-95"
             aria-label="Ligar para o chaveiro"
           >
-            <Phone className="w-4 h-4 text-amber-400 fill-amber-400/30" />
+            <Phone className="w-4 h-4 text-[#facc15] fill-[#facc15]/30" />
             <span className="hidden sm:inline">LIGAR</span>
           </a>
 

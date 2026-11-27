@@ -154,12 +154,9 @@ const MotosPage: React.FC = () => {
               <div className="relative z-10">
                 <div className="mb-8">
                   <h2 className="text-3xl sm:text-5xl md:text-6xl font-black italic uppercase leading-[0.95] text-white break-words">
-                    PRECISÃO &
+                    PRECISÃO & <span className="text-brand-orange">TECNOLOGIA</span>
                   </h2>
-                  <h2 className="text-3xl sm:text-5xl md:text-6xl font-black italic uppercase leading-[0.95] text-brand-orange mb-3 break-words">
-                    TECNOLOGIA
-                  </h2>
-                  <p className="text-sm sm:text-lg md:text-2xl font-medium uppercase tracking-[0.1em] text-gray-400">
+                  <p className="text-sm sm:text-lg md:text-2xl font-medium uppercase tracking-[0.1em] text-gray-400 mt-2">
                     PARA SUA MOTO
                   </p>
                 </div>

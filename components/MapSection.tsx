@@ -24,7 +24,7 @@ const MapSection: React.FC = () => {
             <div className="w-12 h-12 bg-brand-orange text-slate-950 rounded-full flex items-center justify-center mx-auto mb-4 shadow-[0_0_15px_rgba(245,158,11,0.4)]">
               <MapPin className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-black text-white mb-2 uppercase tracking-tight">{COMPANY_INFO.city}</h3>
+            <h2 className="text-xl font-black text-white mb-2 uppercase tracking-tight">{COMPANY_INFO.city}</h2>
             <p className="text-gray-400 mb-6 text-xs font-medium">Atendemos Cajamar, Santana de Parnaíba e toda a região com máxima agilidade móvel 24 horas.</p>
             {/* GPS link removed as per instructions - no profile provided */}
          </div>

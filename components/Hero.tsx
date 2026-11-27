@@ -51,7 +51,7 @@ export const Hero: React.FC<HeroProps> = ({ cidadeNome = "CAJAMAR" }) => {
               <span className="block text-[#FAF2E6]">
                 CHAVEIRO 24 HORAS
               </span>
-              <span className="block text-[#E1A639]">
+              <span className="block text-[#facc15]">
                 {cidadeNome.toUpperCase()}
               </span>
             </h1>

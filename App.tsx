@@ -170,6 +170,14 @@ const App: React.FC = () => {
     if (ogTitle) ogTitle.setAttribute('content', title);
     const ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.setAttribute('content', desc);
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', `${window.location.origin}${currentPath === '/' ? '' : currentPath}`);
+
+    // Atualizar Twitter Cards
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.setAttribute('content', title);
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.setAttribute('content', desc);
 
     // Garantir tag <link rel="canonical">
     let canonicalLink = document.querySelector('link[rel="canonical"]');
