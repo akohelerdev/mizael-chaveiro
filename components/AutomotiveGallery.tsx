@@ -43,8 +43,8 @@ export const AutomotiveGallery: React.FC<AutomotiveGalleryProps> = ({
       </div>
 
       <div className="space-y-4">
-        <GalleryCarousel images={galleryImages1} direction="left" speed={30} />
-        <GalleryCarousel images={galleryImages2} direction="right" speed={35} />
+        <GalleryCarousel images={galleryImages1} />
+        <GalleryCarousel images={galleryImages2} />
       </div>
     </section>
   );
