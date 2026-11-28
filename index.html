@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18522139258"></script>
+    <script src="/tracking.js"></script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mizael Chaveiro | Chaveiro 24 Horas em Cajamar e Santana de Parnaíba - SP</title>
@@ -171,100 +175,9 @@
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap">
     </noscript>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18156648068"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-18156648068');
-    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
-
-    <!-- Google Ads WhatsApp Conversion Tracking -->
-    <script>
-    (function() {
-      var ADS_ID = 'AW-18156648068';
-      var LABEL = 'LQWtCMzHrrEdEITt4dFD';
-
-      function isWhatsAppLink(value) {
-        if (!value) return false;
-        var href = String(value).toLowerCase().trim();
-        return (
-          href.indexOf('wa.me/') !== -1 ||
-          href.indexOf('api.whatsapp.com/') !== -1 ||
-          href.indexOf('web.whatsapp.com/') !== -1 ||
-          href.indexOf('whatsapp://') === 0
-        );
-      }
-
-      function findWhatsAppTarget(el) {
-        while (el && el !== document && el.nodeType === 1) {
-          var attributes = [
-            'data-whatsapp',
-            'data-href',
-            'href',
-            'data-whatsapp-url',
-            'data-whatsapp-link'
-          ];
-
-          for (var i = 0; i < attributes.length; i++) {
-            var value = el.getAttribute && el.getAttribute(attributes[i]);
-            if (isWhatsAppLink(value)) {
-              return {
-                element: el,
-                href: value
-              };
-            }
-          }
-          el = el.parentNode;
-        }
-        return null;
-      }
-
-      var lastFiredAt = 0;
-      function shouldFire() {
-        var now = Date.now();
-        if (now - lastFiredAt < 1000) {
-          return false;
-        }
-        lastFiredAt = now;
-        return true;
-      }
-
-      function fireConversion(customLabel) {
-        if (!shouldFire()) {
-          return;
-        }
-        if (typeof window.gtag !== 'function') {
-          return;
-        }
-        window.gtag('event', 'conversion', {
-          'send_to': ADS_ID + '/' + (customLabel || LABEL)
-        });
-      }
-
-      function handleClick(event) {
-        var target = findWhatsAppTarget(event.target);
-        if (!target) {
-          return;
-        }
-
-        var customLabel = null;
-        if (target.element && target.element.getAttribute) {
-          customLabel = target.element.getAttribute('data-adslabel') || null;
-        }
-
-        fireConversion(customLabel);
-      }
-
-      document.addEventListener('click', handleClick, true);
-      document.addEventListener('auxclick', handleClick, true);
-    })();
-    </script>
   </body>
 </html>
